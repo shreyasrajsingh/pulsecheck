@@ -1,0 +1,27 @@
+{
+  "name": "pulsecheck",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript CLI and library for HTTP health assertions and latency percentile benchmarking",
+  "type": "module",
+  "bin": {
+    "pulsecheck": "./bin/pulsecheck.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "keywords": [
+    "cli",
+    "http",
+    "healthcheck",
+    "benchmark",
+    "observability",
+    "typescript"
+  ],
+  "license": "MIT"
+}
